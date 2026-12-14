@@ -1,0 +1,40 @@
+GANITSAR - publish in a NEW GitHub repository (version v8)
+
+You only need ONE file: index.html (students AND teacher admin are inside it).
+
+A. CREATE THE REPOSITORY
+1. Go to github.com and sign in. Click the + (top right) > New repository.
+2. Repository name: for example  ganitsar   (small letters, no spaces).
+3. Choose Public. (GitHub Pages on a free account needs a public repository.)
+4. Tick "Add a README file". Click Create repository.
+
+B. UPLOAD THE FILE
+1. In the new repository click Add file > Upload files.
+2. Drag in index.html (the file must be named exactly  index.html ; rename it if it came as "index (1).html").
+3. Wait for the green tick, then click Commit changes.
+
+C. TURN ON THE WEBSITE
+1. Repository > Settings > Pages.
+2. Under "Build and deployment": Source = Deploy from a branch.
+3. Branch = main, folder = / (root). Click Save.
+4. Wait 1-3 minutes. The address appears at the top:
+   https://YOUR-USERNAME.github.io/ganitsar/
+5. Open it. At the bottom of the page you should see "Version 14-12-2026 · v8".
+
+D. TEACHER SETUP (once, so what you add shows for students)
+1. GitHub > your picture > Settings > Developer settings > Personal access tokens > Fine-grained tokens > Generate new token.
+   - Repository access: Only select repositories > choose the new repository.
+   - Permissions > Repository permissions > Contents: Read and write.
+   - Generate token and copy it (starts with github_pat_). You see it only once.
+2. Open  https://YOUR-USERNAME.github.io/ganitsar/#admin  (or the "Teacher / Admin" link on the student page).
+3. Passcode: 24022014 (asked once per browser).
+4. In the "GitHub connection" box check the repository (your-username/ganitsar) and branch (main), paste the token, press Save.
+   The page reads the repository name from its own address, so a new repository name needs no code change.
+5. Add a class, test or study material. After 1-10 minutes students refresh and see it.
+
+E. APK
+Build the app in html2app using the website address from step C4 (or the zip with index.html).
+
+NOTES
+- The token stays only in your browser. Never share it or put it in a file.
+- Student scores and usernames stay on each student's own phone.
